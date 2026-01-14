@@ -1,0 +1,185 @@
+ /* =========================
+   GLOBAL RESET & BASE
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(
+      circle at top,
+      rgba(56, 189, 248, 0.12),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #020617, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #e5e7eb;
+}
+
+/* =========================
+   MAIN CARD
+========================= */
+.translator {
+  width: 420px;
+  background: rgba(2, 6, 23, 0.95);
+  backdrop-filter: blur(14px);
+  padding: 28px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow:
+    0 30px 60px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 13.5px;
+  color: #94a3b8;
+  margin-bottom: 22px;
+}
+
+/* =========================
+   TEXTAREAS
+========================= */
+textarea {
+  width: 100%;
+  min-height: 115px;
+  background: linear-gradient(180deg, #020617, #020617);
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 14px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #e5e7eb;
+  outline: none;
+  margin-bottom: 16px;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+textarea::placeholder {
+  color: #64748b;
+}
+
+textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+}
+
+/* =========================
+   LANGUAGE SELECT
+========================= */
+.language-select {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+select {
+  flex: 1;
+  background: linear-gradient(180deg, #020617, #020617);
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 11px 12px;
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+}
+
+/* =========================
+   TRANSLATE BUTTON
+========================= */
+.translate-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  border: none;
+  border-radius: 14px;
+  padding: 14px;
+  font-size: 15.5px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #020617;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  box-shadow:
+    0 10px 25px rgba(56, 189, 248, 0.35),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.translate-btn:hover {
+  transform: translateY(-1.5px);
+  box-shadow:
+    0 14px 35px rgba(56, 189, 248, 0.45),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+}
+
+.translate-btn:active {
+  transform: scale(0.97);
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+.action-buttons {
+  display: flex;
+  gap: 14px;
+}
+
+.action-buttons button {
+  flex: 1;
+  background: linear-gradient(180deg, #020617, #020617);
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  padding: 11px;
+  color: #e5e7eb;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: border 0.2s ease, background 0.2s ease, transform 0.15s ease;
+}
+
+.action-buttons button:hover {
+  border-color: #38bdf8;
+  background: rgba(56, 189, 248, 0.05);
+}
+
+.action-buttons button:active {
+  transform: scale(0.96);
+}
+
+/* =========================
+   ICONS
+========================= */
+i {
+  font-size: 15px;
+}

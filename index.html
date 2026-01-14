@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Language Translation Tool</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="translator">
+
+    <h1>Language Translator</h1>
+    <p class="subtitle">Translate text instantly across languages</p>
+
+    <!-- Input Text -->
+    <textarea
+      id="inputText"
+      placeholder="Enter text to translate..."
+    ></textarea>
+
+    <!-- Language Selection -->
+    <div class="language-select">
+      <select id="sourceLang">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+        <option value="de">German</option>
+      </select>
+
+      <select id="targetLang">
+        <option value="hi">Hindi</option>
+        <option value="en">English</option>
+        <option value="fr">French</option>
+        <option value="es">Spanish</option>
+        <option value="de">German</option>
+      </select>
+    </div>
+
+    <!-- Translate Button -->
+    <button class="translate-btn" onclick="translateText()">
+      <i class="fas fa-language"></i>
+      Translate
+    </button>
+
+    <!-- Output Text -->
+    <textarea
+      id="outputText"
+      placeholder="Translated text will appear here..."
+      readonly
+    ></textarea>
+
+    <!-- Action Buttons -->
+    <div class="action-buttons">
+      <button onclick="copyText()">
+        <i class="fas fa-copy"></i>
+        Copy
+      </button>
+
+      <button onclick="speakText()">
+        <i class="fas fa-volume-up"></i>
+        Speak
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
