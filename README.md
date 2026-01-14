@@ -1,0 +1,1 @@
+The Language Translation Tool consists of index.html, style.css, and script.js. It features a web interface for multi-language translation using the MyMemory API, along with integrated text-to-speech and clipboard copy functionalities.
